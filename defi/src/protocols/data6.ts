@@ -2169,7 +2169,7 @@ const data6: Protocol[] = [
     name: "VisionBoard Vault",
     address: null,
     symbol: "-",
-    url: " ", // pending to add url https://vault.visionboardfinance.com
+    url: "https://vault.visionboardfinance.com",
     description: "VisionBoard Vault is a HyperEVM perps strategy vault where users deposit USDC for VBV shares, with capital traded algorithmically on Hyperliquid and vault returns reflected through NAV per share",
     chain: "Hyperliquid L1",
     logo: `${baseIconsUrl}/visionboard-vault.jpg`,
